@@ -1,90 +1,103 @@
-    * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    /* background-color: black; */
-    }
+@font-face {
+  font-family: anime;
+  src: url(Anime.otf);
+}
 
-    html,
-    body {
-    height: 100%;
-    width: 100%;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* background-color: black; */
+}
 
-    main {
-    height: 100%;
-    width: 100%;
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-        url(https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&auto=format&fit=crop&q=60);
-    background-size: cover;
-    background-position: center;
-    text-align: center;
-    }
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
 
-    main h1 {
-    color: white;
-    padding-top: 40px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 55px;
-    transition: all ease 0.5s;  
-    }
+main {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url(https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&auto=format&fit=crop&q=60);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
 
-    main #cardParent {
-        height: 85%;
-        width: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-wrap: wrap;
-        /* background-color: greenyellow; */
-        gap: 30px;
-    }
+main h1 {
+  color: white;
+  padding-top: 30px;
+  font-family: anime;
+  font-size: 55px;
+  transition: all ease 0.5s;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
 
-    .card {
-        height: 200px;
-        width: 200px;
-        background-color: indianred;
-        border-radius: 10px;
-        position: relative;
-        overflow: hidden;
-        box-shadow: 10px 10px 30px black;
+}
 
-    }
+main #cardParent {
+  padding-top: 20px;
+  height: auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  /* background-color: greenyellow; */
+  gap: 30px 30px;
+}
 
-    .innercard {
-        height: 40%;
-        width: 100%;
-        background: linear-gradient(transparent,black);
-        position: absolute;
-        bottom: -40%;
-        transition: all ease 0.5s;  
-    }
+.card {
+  height: 200px;
+  width: 200px;
+  background-color: indianred;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 10px 10px 30px black;
+  transition: all ease 0.5s;
+}
 
-    .card:hover .innercard {
-        bottom: 0;
-    }
+.innercard {
+  height: 40%;
+  width: 100%;
+  background: linear-gradient(transparent, black);
+  position: absolute;
+  bottom: -40%;
+  transition: all ease 0.5s;
+}
 
-    .card img {
-        object-fit: cover;
-        height: 100%;
-        width: 100%;
-    }
+.card:hover .innercard {
+  bottom: 0;
+}
 
-    .card .innercard {
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-end;
-        padding: 20px 10px;
-    }
+.card img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
 
-    .card .innercard h2 {
-        color: crimson;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 15px;
-        
-    }
+.card .innercard {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 20px 10px;
+}
 
-    .card .innercard h5 {
-        color: white;
-        font-family: Arial, Helvetica, sans-serif;
-    }
+.card .innercard h2 {
+  color: orange;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 15px;
+}
+
+.card .innercard h5 {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card:hover {
+  transform: scale(1.2);
+}
+
+
