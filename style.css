@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* background-color: black; */
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url(https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&auto=format&fit=crop&q=60);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+
+main h1 {
+  color: white;
+  padding-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 55px;
+  transition: all ease 0.5s;  
+}
+
+main #cardParent {
+    height: 85%;
+    width: 100%;
+    background-color: greenyellow;
+}
+
+.card {
+    height: 200px;
+    width: 200px;
+    background-color: indianred;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.innercard {
+    height: 40%;
+    width: 100%;
+    background: linear-gradient(transparent,black);
+    position: absolute;
+    bottom: -40%;
+    transition: all ease 0.5s;  
+}
+
+.card:hover .innercard {
+    bottom: 0;
+}
